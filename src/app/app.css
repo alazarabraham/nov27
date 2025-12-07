@@ -1,0 +1,21 @@
+/* src/app/app.css */
+
+:host {
+  display: block;
+  background-color: #ffffff;
+  min-height: 100vh;
+}
+
+/* Default style (mobile-first approach) */
+.content-wrapper {
+    display: flex;
+    flex-direction: column; /* Stacked vertically by default */
+  }
+  
+  /* Tablet and Desktop (using a media query) */
+  @media (min-width: 768px) {
+    .content-wrapper {
+      flex-direction: row; /* Horizontal on wider screens */
+      justify-content: space-between;
+    }
+  }
